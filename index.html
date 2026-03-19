@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GridFlow — Production Grade CSS Grid Example</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#" class="brand">
+        <span class="brand-mark"></span>
+        <span>GridFlow</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#proof">Proof</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-secondary" href="#">Book demo</a>
+        <a class="btn btn-primary" href="#">Start free</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="card hero-copy">
+          <span class="eyebrow">CSS Grid in real production layouts</span>
+          <h1>Build faster, cleaner, more scalable web interfaces.</h1>
+          <p>
+            This page is a realistic example of how CSS Grid is used in modern websites.
+            Instead of using Grid for only basic boxes, it powers hero layouts, analytics panels,
+            feature sections, pricing cards, testimonials, and footer systems.
+          </p>
+
+          <div class="btn-group">
+            <a href="#features" class="btn btn-primary">Explore sections</a>
+            <a href="#pricing" class="btn btn-secondary">See pricing grid</a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-item">
+              <strong>42%</strong>
+              <span>Faster page structuring</span>
+            </div>
+            <div class="trust-item">
+              <strong>3.1x</strong>
+              <span>Cleaner responsive control</span>
+            </div>
+            <div class="trust-item">
+              <strong>99.9%</strong>
+              <span>Stable layout consistency</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card hero-panel">
+          <div class="mini-metrics">
+            <div class="metric">
+              <small>MRR</small>
+              <strong>$84.2k</strong>
+            </div>
+            <div class="metric">
+              <small>New users</small>
+              <strong>1,248</strong>
+            </div>
+            <div class="metric">
+              <small>Conversion</small>
+              <strong>6.8%</strong>
+            </div>
+          </div>
+
+          <div class="analytics">
+            <div class="analytics-head">
+              <h3>Revenue growth</h3>
+              <span class="eyebrow">+18.6%</span>
+            </div>
+            <div class="analytics-bars">
+              <span class="bar-1"></span>
+              <span class="bar-2"></span>
+              <span class="bar-3"></span>
+              <span class="bar-4"></span>
+              <span class="bar-5"></span>
+              <span class="bar-6"></span>
+              <span class="bar-7"></span>
+              <span class="bar-8"></span>
+            </div>
+          </div>
+
+          <div class="activity-feed">
+            <div class="feed-item">
+              <div class="feed-icon bg-success">↑</div>
+              <div>
+                <strong>Growth campaign launched</strong>
+                <p>Landing pages, ads, and tracking all aligned inside one grid-based system.</p>
+              </div>
+              <time>2m ago</time>
+            </div>
+
+            <div class="feed-item">
+              <div class="feed-icon bg-warning">!</div>
+              <div>
+                <strong>Enterprise lead captured</strong>
+                <p>Form funnel and trust block improved completion rate across devices.</p>
+              </div>
+              <time>8m ago</time>
+            </div>
+
+            <div class="feed-item">
+              <div class="feed-icon bg-danger">•</div>
+              <div>
+                <strong>UI audit completed</strong>
+                <p>Grid structure reduced layout inconsistency and card collapse issues.</p>
+              </div>
+              <time>16m ago</time>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container logos">
+        <div class="logo-grid">
+          <div class="logo-item">NOVA</div>
+          <div class="logo-item">ORBIT</div>
+          <div class="logo-item">STACK</div>
+          <div class="logo-item">PULSE</div>
+          <div class="logo-item">FRAME</div>
+          <div class="logo-item">VECTOR</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="proof">
+      <div class="container">
+        <span class="eyebrow">Business proof</span>
+        <h2 class="section-title">Grid is not just for tutorials. It solves real layout problems.</h2>
+        <p class="section-text">
+          In real websites, Grid is often used where there are multiple regions, cards, columns,
+          asymmetrical layouts, dashboards, feature blocks, and footers that must stay clean across screen sizes.
+        </p>
+
+        <div class="stats">
+          <div class="card stat-card">
+            <h3>12-col</h3>
+            <p>Foundation for complex landing page and dashboard alignment.</p>
+          </div>
+          <div class="card stat-card">
+            <h3>Bento</h3>
+            <p>Feature sections with varied card spans and visual hierarchy.</p>
+          </div>
+          <div class="card stat-card">
+            <h3>Auto-fit</h3>
+            <p>Responsive card systems that naturally wrap without breaking.</p>
+          </div>
+          <div class="card stat-card">
+            <h3>1fr</h3>
+            <p>Balanced and proportional space sharing across panels.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <span class="eyebrow">Feature layout</span>
+        <h2 class="section-title">A bento grid section like you would see on premium SaaS websites.</h2>
+        <p class="section-text">
+          This part uses a 12-column Grid system with cards spanning different column widths.
+          This is one of the most common real-world uses of CSS Grid in modern UI design.
+        </p>
+
+        <div class="feature-layout">
+          <article class="card feature-card large">
+            <div>
+              <h3>Command center analytics</h3>
+              <p>
+                Large feature blocks are perfect when you want one message to dominate visually.
+                Grid lets this card span more columns without hacky width percentages.
+              </p>
+            </div>
+            <div class="feature-visual">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </article>
+
+          <article class="card feature-card medium">
+            <div>
+              <h3>Live automation workflows</h3>
+              <p>
+                A medium card beside a larger one creates hierarchy while staying aligned.
+              </p>
+            </div>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="dot"></span>
+                <div>Lead captured → CRM synced</div>
+              </div>
+              <div class="timeline-item">
+                <span class="dot"></span>
+                <div>Proposal sent → status tracked</div>
+              </div>
+              <div class="timeline-item">
+                <span class="dot"></span>
+                <div>Payment confirmed → onboarding triggered</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="card feature-card small tall">
+            <div>
+              <h3>Role-based access</h3>
+              <p>
+                Smaller cards are useful for clear product highlights and compact benefits.
+              </p>
+            </div>
+          </article>
+
+          <article class="card feature-card small">
+            <div>
+              <h3>Visual reporting</h3>
+              <p>
+                Grid makes multi-card reporting layouts predictable and scalable.
+              </p>
+            </div>
+          </article>
+
+          <article class="card feature-card small">
+            <div>
+              <h3>Faster implementation</h3>
+              <p>
+                Developers can build complex sections with less nesting and fewer positioning hacks.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Testimonials</span>
+        <h2 class="section-title">Social proof also benefits from Grid.</h2>
+        <p class="section-text">
+          Testimonial sections often use Grid because each card should align nicely while remaining responsive.
+        </p>
+
+        <div class="testimonial-grid">
+          <article class="card testimonial">
+            <p>
+              “We redesigned our landing pages with Grid and the layout instantly became cleaner,
+              easier to maintain, and much more predictable on tablets.”
+            </p>
+            <div class="person">
+              <div class="avatar"></div>
+              <div>
+                <strong>Amara D.</strong><br />
+                <span class="section-text">Growth Lead, NovaLayer</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card testimonial">
+            <p>
+              “The feature section used to rely on too many nested flex containers. Switching to Grid
+              made it feel like an actual system instead of a patchwork.”
+            </p>
+            <div class="person">
+              <div class="avatar"></div>
+              <div>
+                <strong>Daniel K.</strong><br />
+                <span class="section-text">Frontend Engineer, PulseOps</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card testimonial">
+            <p>
+              “Pricing cards, footers, and dashboard panels all became easier to scale once Grid was
+              treated as the page layout foundation.”
+            </p>
+            <div class="person">
+              <div class="avatar"></div>
+              <div>
+                <strong>Ifeoma T.</strong><br />
+                <span class="section-text">Product Designer, StackRoot</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <span class="eyebrow">Pricing cards</span>
+        <h2 class="section-title">Another very common production use case.</h2>
+        <p class="section-text">
+          Pricing sections are usually cleanest when each card is handled as part of a responsive Grid.
+        </p>
+
+        <div class="pricing-grid">
+          <article class="card price-card">
+            <h3>Starter</h3>
+            <div class="price">$29 <small>/mo</small></div>
+            <ul class="price-list">
+              <li><span>✓</span><span>3 projects</span></li>
+              <li><span>✓</span><span>Basic analytics</span></li>
+              <li><span>✓</span><span>Email support</span></li>
+            </ul>
+            <a href="#" class="btn btn-secondary">Choose plan</a>
+          </article>
+
+          <article class="card price-card featured">
+            <h3>Growth</h3>
+            <div class="price">$89 <small>/mo</small></div>
+            <ul class="price-list">
+              <li><span>✓</span><span>Unlimited projects</span></li>
+              <li><span>✓</span><span>Advanced automation</span></li>
+              <li><span>✓</span><span>Priority support</span></li>
+            </ul>
+            <a href="#" class="btn btn-primary">Start trial</a>
+          </article>
+
+          <article class="card price-card">
+            <h3>Scale</h3>
+            <div class="price">$199 <small>/mo</small></div>
+            <ul class="price-list">
+              <li><span>✓</span><span>Custom workflows</span></li>
+              <li><span>✓</span><span>Team permissions</span></li>
+              <li><span>✓</span><span>Dedicated success manager</span></li>
+            </ul>
+            <a href="#" class="btn btn-secondary">Talk to sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-column">
+        <a href="#" class="brand">
+          <span class="brand-mark"></span>
+          <span>GridFlow</span>
+        </a>
+        <p>
+          A production-style example showing how CSS Grid is used across real website sections,
+          not only beginner demos.
+        </p>
+      </div>
+
+      <div class="footer-column">
+        <h4>Product</h4>
+        <a href="#">Features</a>
+        <a href="#">Pricing</a>
+        <a href="#">Integrations</a>
+        <a href="#">Changelog</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+        <a href="#">Contact</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Resources</h4>
+        <a href="#">Documentation</a>
+        <a href="#">Guides</a>
+        <a href="#">API</a>
+        <a href="#">Help center</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 GridFlow. All rights reserved.</span>
+      <span>Built with CSS Grid for real layout structure.</span>
+    </div>
+  </footer>
+</body>
+</html>
